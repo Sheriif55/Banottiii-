@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Banottiii♥️♥️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loginScreen">
+        <h2>أدخل الباسورد</h2>
+        <input type="password" id="passwordInput" placeholder="Password">
+        <button onclick="checkPassword()">دخول</button>
+        <p id="loginMessage"></p>
+    </div>
+
+    <div id="mainContent" style="display:none;">
+        <h1>Banottiii♥️♥️</h1>
+        <div id="countdown"></div>
+        <div id="loveMessage"></div>
+        <div id="images">
+            <img src="public/images/1.jpg" alt="image1">
+            <img src="public/images/2.jpg" alt="image2">
+            <img src="public/images/3.jpg" alt="image3">
+        </div>
+        <audio controls autoplay loop>
+            <source src="public/music/song.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

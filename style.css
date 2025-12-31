@@ -1,0 +1,12 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: #ffe6f0;
+    text-align: center;
+    color: #8B0000;
+}
+#loginScreen { margin-top: 100px; }
+#mainContent { margin-top: 50px; }
+img { width: 200px; margin: 10px; border-radius: 10px; }
+.fade-in { opacity: 0; animation: fadeIn 1s forwards; margin-bottom: 20px; font-size: 18px; line-height: 1.6; }
+@keyframes fadeIn { to { opacity: 1; } }
